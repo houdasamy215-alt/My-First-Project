@@ -1,3 +1,6 @@
+## Dashboard Preview
+
+![Marketing Campaign Dashboard](dashboard.png)
 Marketing Campaign Analysis 📊
 
 Project Overview
